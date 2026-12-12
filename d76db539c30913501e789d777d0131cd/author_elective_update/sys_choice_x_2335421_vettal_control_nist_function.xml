@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="nist_function" table="x_2335421_vettal_control" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>nist_function</element>
+            <name>x_2335421_vettal_control</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 16:31:31</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>nist_function</sys_name>
+            <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+            <sys_update_name>sys_choice_x_2335421_vettal_control_nist_function</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:31:31</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>nist_function</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Govern</label>
+            <language>en</language>
+            <name>x_2335421_vettal_control</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 16:31:31</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:31:31</sys_updated_on>
+            <value>govern</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>nist_function</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Map</label>
+            <language>en</language>
+            <name>x_2335421_vettal_control</name>
+            <sequence>20</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 16:31:42</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:31:42</sys_updated_on>
+            <value>map</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>nist_function</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Measure</label>
+            <language>en</language>
+            <name>x_2335421_vettal_control</name>
+            <sequence>30</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 16:31:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:31:58</sys_updated_on>
+            <value>measure</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>nist_function</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Manage</label>
+            <language>en</language>
+            <name>x_2335421_vettal_control</name>
+            <sequence>40</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 16:32:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:32:10</sys_updated_on>
+            <value>manage</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

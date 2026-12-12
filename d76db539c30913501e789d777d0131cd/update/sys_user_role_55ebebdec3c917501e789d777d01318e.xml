@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Approves or rejects high-risk AI use cases.</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>PK3Nm4SPJ5yHUBMGiN3b/hneyN6SCf3dtw/7ERhjl5s=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2335421_vettal.board</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>board</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 19:23:25</sys_created_on>
+        <sys_id>55ebebdec3c917501e789d777d01318e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2335421_vettal.board</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_user_role_55ebebdec3c917501e789d777d01318e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 19:23:25</sys_updated_on>
+    </sys_user_role>
+</record_update>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="175e71b9c30913501e789d777d0131d9" extends="task" label="AI Use Case" max_length="40" name="x_2335421_vettal_ai_use_case" type="collection">
+        <element label="Department" max_length="32" name="department" reference="cmn_department" type="reference"/>
+        <element label="Purpose" max_length="4000" name="purpose" type="string"/>
+        <element choice="1" label="Risk tier" max_length="40" name="risk_tier" read_only="true" read_only_option="display_read_only" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Unacceptable" sequence="10" value="unacceptable"/>
+                <element inactive_on_update="false" label="Limited" sequence="30" value="limited"/>
+                <element inactive_on_update="false" label="High" sequence="20" value="high"/>
+                <element inactive_on_update="false" label="Minimal" sequence="40" value="minimal"/>
+            </choice>
+        </element>
+        <element label="Business owner" mandatory="true" max_length="32" name="business_owner" reference="sys_user" type="reference"/>
+        <element choice="1" label="AI type" max_length="40" name="ai_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Chatbot" sequence="40" value="chatbot"/>
+                <element inactive_on_update="false" label="Predictive ML" sequence="20" value="predictive_ml"/>
+                <element inactive_on_update="false" label="Computer vision" sequence="30" value="computer_vision"/>
+                <element inactive_on_update="false" label="Generative AI" sequence="10" value="generative_ai"/>
+                <element inactive_on_update="false" label="Other" sequence="50" value="other"/>
+            </choice>
+        </element>
+        <element label="Approved on" max_length="40" name="approved_on" read_only="true" read_only_option="display_read_only" type="glide_date"/>
+        <element label="Next review" max_length="40" name="next_review" read_only="true" read_only_option="display_read_only" type="glide_date"/>
+        <element choice="1" default="draft" label="Stage" max_length="40" name="stage" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Retired" sequence="70" value="retired"/>
+                <element inactive_on_update="false" label="Approved" sequence="40" value="approved"/>
+                <element inactive_on_update="false" label="Board review" sequence="30" value="board_review"/>
+                <element inactive_on_update="false" label="Rejected" sequence="50" value="rejected"/>
+                <element inactive_on_update="false" label="Monitoring" sequence="60" value="monitoring"/>
+                <element inactive_on_update="false" label="Draft" sequence="10" value="draft"/>
+                <element inactive_on_update="false" label="Assessment" sequence="20" value="assessment"/>
+            </choice>
+        </element>
+        <element label="Vendor or model" max_length="100" name="vendor_model" type="string"/>
+        <element label="Risk score" max_length="40" name="risk_score" read_only="true" read_only_option="display_read_only" type="integer"/>
+    </element>
+</database>

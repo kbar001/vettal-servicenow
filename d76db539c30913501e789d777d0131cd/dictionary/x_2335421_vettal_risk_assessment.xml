@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="effe79f9c30913501e789d777d01317b" label="Risk Assessment" max_length="40" name="x_2335421_vettal_risk_assessment" type="collection">
+        <element label="Customer-facing" max_length="40" name="customer_facing" type="boolean"/>
+        <element label="Vendor trains on our data" max_length="40" name="vendor_trains_on_data" type="boolean"/>
+        <element label="Affects decisions about people" max_length="40" name="decisions_about_people" type="boolean"/>
+        <element label="Prohibited practice" max_length="40" name="prohibited_practice" type="boolean"/>
+        <element label="Uses sensitive data" max_length="40" name="uses_sensitive_data" type="boolean"/>
+        <element choice="1" label="Tier" max_length="40" name="tier" read_only="true" read_only_option="display_read_only" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Limited" sequence="30" value="limited"/>
+                <element inactive_on_update="false" label="Minimal" sequence="40" value="minimal"/>
+                <element inactive_on_update="false" label="Unacceptable" sequence="10" value="unacceptable"/>
+                <element inactive_on_update="false" label="High" sequence="20" value="high"/>
+            </choice>
+        </element>
+        <element label="Outputs can be explained" max_length="40" name="explainable" type="boolean"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Use case" mandatory="true" max_length="32" name="use_case" reference="x_2335421_vettal_ai_use_case" type="reference"/>
+        <element label="Human reviews outputs" max_length="40" name="human_review" type="boolean"/>
+        <element label="Uses personal data" max_length="40" name="uses_personal_data" type="boolean"/>
+        <element label="Assessor" max_length="32" name="assessor" reference="sys_user" type="reference"/>
+        <element choice="1" default="draft" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Reviewed" sequence="30" value="reviewed"/>
+                <element inactive_on_update="false" label="Draft" sequence="10" value="draft"/>
+                <element inactive_on_update="false" label="Submitted" sequence="20" value="submitted"/>
+            </choice>
+        </element>
+        <element label="Analyst notes" max_length="4000" name="analyst_notes" type="string"/>
+        <element label="Score" max_length="40" name="score" read_only="true" read_only_option="display_read_only" type="integer"/>
+        <index name="index">
+            <element name="assessor"/>
+        </index>
+        <index name="index2">
+            <element name="use_case"/>
+        </index>
+    </element>
+</database>

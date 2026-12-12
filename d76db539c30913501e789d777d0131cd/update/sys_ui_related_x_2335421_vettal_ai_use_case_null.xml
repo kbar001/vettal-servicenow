@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="x_2335421_vettal_ai_use_case" version="2" view="">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <group_by_field/>
+            <list_id display_value="AI Use Case - Default view" name="x_2335421_vettal_ai_use_case" related_list="NULL" sys_domain="global" view="Default view">cc1fcf92c34917501e789d777d01314d</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>x_2335421_vettal_risk_assessment.use_case</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 17:17:14</sys_created_on>
+            <sys_id>081fcf92c34917501e789d777d013150</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 17:17:14</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <group_by_field/>
+            <list_id display_value="AI Use Case - Default view" name="x_2335421_vettal_ai_use_case" related_list="NULL" sys_domain="global" view="Default view">cc1fcf92c34917501e789d777d01314d</list_id>
+            <order_by/>
+            <position>1</position>
+            <related_list>x_2335421_vettal_control_attestation.use_case</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 17:17:14</sys_created_on>
+            <sys_id>081fcf92c34917501e789d777d013151</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 17:17:14</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <group_by_field/>
+            <list_id display_value="AI Use Case - Default view" name="x_2335421_vettal_ai_use_case" related_list="NULL" sys_domain="global" view="Default view">cc1fcf92c34917501e789d777d01314d</list_id>
+            <order_by/>
+            <position>2</position>
+            <related_list>x_2335421_vettal_finding.use_case</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 17:17:14</sys_created_on>
+            <sys_id>8c1fcf92c34917501e789d777d013151</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 17:17:14</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>AI Use Case - Default view</calculated_name>
+            <filter/>
+            <name>x_2335421_vettal_ai_use_case</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 17:17:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>cc1fcf92c34917501e789d777d01314d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>AI Use Case - Default view</sys_name>
+            <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+            <sys_update_name>sys_ui_related_x_2335421_vettal_ai_use_case_null</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 17:17:14</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>
