@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="uses_personal_data" label="Uses personal data" language="en" table="x_2335421_vettal_risk_assessment">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>uses_personal_data</element>
+            <help/>
+            <hint/>
+            <label>Uses personal data</label>
+            <language>en</language>
+            <name>x_2335421_vettal_risk_assessment</name>
+            <plural>Uses personal data</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-11 16:05:09</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Uses personal data</sys_name>
+            <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+            <sys_update_name>sys_documentation_x_2335421_vettal_risk_assessment_uses_personal_data_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-11 16:05:09</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

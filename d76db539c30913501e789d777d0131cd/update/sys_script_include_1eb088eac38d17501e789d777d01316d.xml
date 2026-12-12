@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_2335421_vettal.RiskScorer</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>RiskScorer</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var RiskScorer = Class.create();
+RiskScorer.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+    FIELDS: ['uses_personal_data', 'uses_sensitive_data', 'decisions_about_people',
+        'customer_facing', 'vendor_trains_on_data', 'human_review', 'explainable'],
+    WEIGHTS: [15, 25, 30, 10, 15, -15, -10],
+
+    // answers = plain object of true/false values
+    calculate: function (answers) {
+        if (answers.prohibited_practice) return { score: 0, tier: 'unacceptable' };
+        var score = 0;
+        for (var i = 0; i < this.FIELDS.length; i++) {
+            if (answers[this.FIELDS[i]]) score += this.WEIGHTS[i];
+        }
+        score = Math.max(score, 0);
+        var tier = score >= 50 ? 'high' : (score >= 20 ? 'limited' : 'minimal');
+        return { score: score, tier: tier };
+    },
+
+    // Reads a Risk Assessment record into a plain object
+    answersFrom: function (gr) {
+        var answers = { prohibited_practice: gr.getValue('prohibited_practice') == '1' };
+        for (var i = 0; i < this.FIELDS.length; i++) {
+            answers[this.FIELDS[i]] = gr.getValue(this.FIELDS[i]) == '1';
+        }
+        return answers;
+    },
+
+    // Called from the browser with GlideAjax; values arrive as 'true' or 'false'
+    getTier: function () {
+        var answers = { prohibited_practice: this.getParameter('sysparm_prohibited_practice') == 'true' };
+        for (var i = 0; i < this.FIELDS.length; i++) {
+            answers[this.FIELDS[i]] = this.getParameter('sysparm_' + this.FIELDS[i]) == 'true';
+        }
+        return JSON.stringify(this.calculate(answers));
+    },
+
+    type: 'RiskScorer'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 20:56:46</sys_created_on>
+        <sys_id>1eb088eac38d17501e789d777d01316d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>RiskScorer</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_script_include_1eb088eac38d17501e789d777d01316d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 20:56:46</sys_updated_on>
+    </sys_script_include>
+</record_update>

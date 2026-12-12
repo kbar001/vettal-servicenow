@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b84fb13dc30913501e789d777d01311d" label="Control" max_length="40" name="x_2335421_vettal_control" type="collection">
+        <element display="true" label="Name" max_length="100" name="name" type="string"/>
+        <element label="Description" max_length="4000" name="description" type="string"/>
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="NIST AI RMF function" max_length="40" name="nist_function" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Manage" sequence="40" value="manage"/>
+                <element inactive_on_update="false" label="Measure" sequence="30" value="measure"/>
+                <element inactive_on_update="false" label="Govern" sequence="10" value="govern"/>
+                <element inactive_on_update="false" label="Map" sequence="20" value="map"/>
+            </choice>
+        </element>
+        <element choice="1" label="Required for" max_length="40" name="required_for" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High only" sequence="30" value="high_only"/>
+                <element inactive_on_update="false" label="All" sequence="10" value="all"/>
+                <element inactive_on_update="false" label="Limited and above" sequence="20" value="limited_and_above"/>
+            </choice>
+        </element>
+    </element>
+</database>

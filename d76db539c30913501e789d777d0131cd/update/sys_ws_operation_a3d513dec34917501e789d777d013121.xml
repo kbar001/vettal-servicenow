@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl/>
+        <http_method>GET</http_method>
+        <name>approved</name>
+        <operation_script><![CDATA[(function process(request, response) {
+    var out = [];
+    var uc = new GlideRecord('x_2335421_vettal_ai_use_case');
+    uc.addQuery('stage', 'IN', 'approved,monitoring');
+    uc.orderBy('number');
+    uc.query();
+    while (uc.next()) {
+        out.push({
+            number: uc.getValue('number'),
+            name: uc.getValue('short_description'),
+            vendor_model: uc.getValue('vendor_model'),
+            risk_tier: uc.getValue('risk_tier'),
+            owner: uc.business_owner.getDisplayValue(),
+            next_review: uc.getValue('next_review')
+        });
+    }
+    response.setBody({ count: out.length, use_cases: out });
+})(request, response);]]></operation_script>
+        <operation_uri>/api/x_2335421_vettal/inventory/approved</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/approved</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <support_trailing_slash>false</support_trailing_slash>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 17:51:45</sys_created_on>
+        <sys_id>a3d513dec34917501e789d777d013121</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>approved</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_ws_operation_a3d513dec34917501e789d777d013121</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 17:51:45</sys_updated_on>
+        <web_service_definition display_value="Vettal Inventory">67f4975ec34917501e789d777d0131cc</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>

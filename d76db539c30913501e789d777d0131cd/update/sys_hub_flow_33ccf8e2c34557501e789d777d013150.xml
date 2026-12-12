@@ -1,0 +1,1212 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1362000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>vettal__board_approval</internal_name>
+        <label_cache>[{"name":"Updated_1.current.business_owner.email","label":"Trigger - Record Updated➛AI Use Case Record➛Business owner➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"68e5c281-327f-4368-80bc-c930e6e1d00c":["ah_to"]}},{"name":"Updated_1.current","label":"Trigger - Record Updated➛AI Use Case Record","reference":"x_2335421_vettal_ai_use_case","reference_display":"AI Use Case","type":"reference","base_type":"reference","usedInstances":{"df4479b7-65b0-490e-8c38-6e9dc359044e":["record"],"e060b1a0-c5a2-4d5d-adb7-ce6c9b00b5f8":["record"],"57778267-f1ff-443a-bee4-39f9e422013d":["record"],"230241e5-c6bc-4c1f-89e2-d1415fc06dd2":["record"]},"attributes":{}},{"name":"{{static.6a6cbca2c34557501e789d777d0131a3}}","label":"Vettal Governance Board","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"df4479b7-65b0-490e-8c38-6e9dc359044e":["approval_conditions"]}},{"name":"df4479b7-65b0-490e-8c38-6e9dc359044e.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"d93ca9aa-ad98-4305-8c74-f6b850cd933b":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>a402016ec34557501e789d777d0131cd</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Vettal - Board approval</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>7802416ec34557501e789d777d013158</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:16:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>33ccf8e2c34557501e789d777d013150</sys_id>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_name>Vettal - Board approval</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_hub_flow_33ccf8e2c34557501e789d777d013150</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:28</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>1902816ec34557501e789d777d013109</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=33ccf8e2c34557501e789d777d013150"/>
+    <sys_variable_value action="delete_multiple" query="document_key=33ccf8e2c34557501e789d777d013150"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_2335421_vettal_ai_use_case">stage=board_review<item display_value="Board review" endquery="false" field="stage" goto="false" newquery="false" operator="=" or="false" value="board_review"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>false</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7802416ec34557501e789d777d013158</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:27</sys_updated_on>
+        <table>x_2335421_vettal_ai_use_case</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>33ccf8e2c34557501e789d777d013150</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:27</sys_created_on>
+        <sys_id>b002416ec34557501e789d777d01315a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:27</sys_updated_on>
+        <trigger display_value="">7802416ec34557501e789d777d013158</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=33ccf8e2c34557501e789d777d013150^sys_idNOT INb002416ec34557501e789d777d01315a"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=33ccf8e2c34557501e789d777d013150"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=33ccf8e2c34557501e789d777d013150^sys_idNOT IN37cc7ce2c34557501e789d777d01316b"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>33ccf8e2c34557501e789d777d013150</id>
+        <name>Vettal - Board approval</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:16:43</sys_created_on>
+        <sys_id>37cc7ce2c34557501e789d777d01316b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:16:43</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=37cc7ce2c34557501e789d777d01316b"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=33ccf8e2c34557501e789d777d013150^sys_idNOT IN28ec3026c34557501e789d777d01319e,7cec7026c34557501e789d777d013105,f4ec3026c34557501e789d777d0131fa"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Vettal - Board approval">33ccf8e2c34557501e789d777d013150</model>
+        <model_id>33ccf8e2c34557501e789d777d013150</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_33ccf8e2c34557501e789d777d013150</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:17:03</sys_created_on>
+        <sys_id>28ec3026c34557501e789d777d01319e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:34:32</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=28ec3026c34557501e789d777d01319e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Vettal - Board approval">33ccf8e2c34557501e789d777d013150</model>
+        <model_id>33ccf8e2c34557501e789d777d013150</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_33ccf8e2c34557501e789d777d013150</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:17:04</sys_created_on>
+        <sys_id>7cec7026c34557501e789d777d013105</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:17:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7cec7026c34557501e789d777d013105"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Vettal - Board approval">33ccf8e2c34557501e789d777d013150</model>
+        <model_id>33ccf8e2c34557501e789d777d013150</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_33ccf8e2c34557501e789d777d013150</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:17:04</sys_created_on>
+        <sys_id>f4ec3026c34557501e789d777d0131fa</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:34:32</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f4ec3026c34557501e789d777d0131fa"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=33ccf8e2c34557501e789d777d013150"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=33ccf8e2c34557501e789d777d013150"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=33ccf8e2c34557501e789d777d013150^sys_idNOT INe8ecbce2c34557501e789d777d0131ae"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">33ccf8e2c34557501e789d777d013150</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:17:03</sys_created_on>
+        <sys_id>e8ecbce2c34557501e789d777d0131ae</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:18</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=33ccf8e2c34557501e789d777d013150^sys_idNOT IN0a01c1e6c34557501e789d777d0131d8,4ec04daac34557501e789d777d01317f,bc5001aac34557501e789d777d013126,f64db8e2c34557501e789d777d01319f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">33ccf8e2c34557501e789d777d013150</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>40d0b487-c83d-44b4-88db-eb52b8697deb</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:35:10</sys_created_on>
+        <sys_id>0a01c1e6c34557501e789d777d0131d8</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:18</sys_updated_on>
+        <ui_id>68e5c281-327f-4368-80bc-c930e6e1d00c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XbW/bNhDHvwqh14YqP8lx3mUNggZYW6D1OgxFIVAkZbGlRI2k4npBvvuOEmVJcaN4cRN0gN8E0VF3/B/vd0f5863HqXfuzehZEMbJDC+C6WQaBGeT5TKeLpPgbLEMxoR6Iy/HGYM3FSNS2ecbLEprgH8p14XA20+thaRcUMVy7/zzl5FXYAXOhinv/PbektkWLBI4ZgIcLyUpM5YbdH0JMQ4V1nivsFozgz40Au8LtlvBM3WbRNwaYcnKCkYe+25YThlsmmCh2cjLcE6xkWq7syiG6ftctIaU5wZCXmgtCceGaWRShliGuUAbblKEUb2979l43zX/ByRMJzZUwuAQiFXEc8IpKPI65sidKSxft8sklZyw94XhMq8P2uBYNGcuRZnl7+qsbVVYgkthOlUpNcRlhU3T6jaqhBySj6ncfGj2veJ5dSAuQSEJFrsnbIzicQl5VoUUDKs2XlRJsjFhJyZYdcYZLgqer6NCyRteBQaZmb8W8OAnQm7AX/N17mNic/LhwLF/BfbLyvwJK24TfAthwPmuOqDo79JqqlPsb27fjaq6w6uaKF6YCwh8w1wKdyPH+3g5hBWdtfh0Yj4L8ysbH72r4x+qref8gFaHe8/maB8fRfsKEDd1r9VwI+Nk7Ag/C/qEP0D2TyfaCX0y0s+DLdRVRzWNLrdq80dxfgziIAzjOIzni2kLypIkdBEnIV6QaQvGBmaTyrD6FlWzqUPyeB9l18JPxBmcX11V6Y0OVtk4w6QTJWXoz0buUAaO71hKmEN5C/fkKLhrEpGRCGontjDAdztbYzveTYoN4hppKJePVhJxJ77jMUJbWaKs1AZeM7DSa5venTB7kY5xpXXWyx/W/X/RUse2znx4xuIWPJxGRnYa5vb2jwK0MRqNfVIqZcsfl5rnTOtIbnKm/AqQuzu031r/zflpHfgRTj9fN913QKK71pX7Wbsm001M12PT4R6rPyz2WqxzPQSnC6J3QVAmeMar4tZ9eCzgdLDuLOiVmpDn+bbpo3iApMbx9et9fQ+gOHvauD+x+HIsjgd/w7GwV+v4ZWA8QFPj+Ns9GuMhHOcnHH91HOfDpSe9Yusy/sqI6SD5lywVurhGcHyIYPizwRrl0tgPRkiZ0X1mD3H5KZf945ntHHd5/SjXB+AOT9f+r/QRiwfLnUz6U0vS7fMM1jert783BB4gaTdWa0F7Ch17qclES97iyLEazufT8MRed64WGzqhShaFy+2o2frlX58G07xJFgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0a01c1e6c34557501e789d777d0131d8"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">33ccf8e2c34557501e789d777d013150</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>40d0b487-c83d-44b4-88db-eb52b8697deb</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:34:05</sys_created_on>
+        <sys_id>4ec04daac34557501e789d777d01317f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:34:33</sys_updated_on>
+        <ui_id>230241e5-c6bc-4c1f-89e2-d1415fc06dd2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1U22obMRD9FbPPy7IX2yR+CzWGPDSBtMlLGsSsNLZVtJdKWseu8b93tKt1nEtTEwylUL1pNHPmnNFh7reBFMEkGKKIk/NkzLMky9I4Ts+GST7O8iQVGSAmQRiUUCBlauSVFnRfgWpcYLu9rQVYFCyJeKM1lna3o3chTa1gc+fTKMKXUgl6Dyb3D2FQgyZEizqYbF882U2NTEGOigqnFW8KAh1cTgnjWLZ99U1P9yV914PuwqMz6YL05PgkcRjg2mIpkNrNQRkMgwJKklnpTTCxuqGARhDXpdrsM5aytJ3SAtZG/iT8Yezy5kjSuJ/C/sr8hPrhVJLjdW1lVXYRC7nqJ1eppiivOglutjiHRtmD2TaG8LB2lB2JjuH8y7J6vOn7zWTZqvNsVcVB7W9grZZ5Y9G470CF7VAKqGtZLlitq5Vsi4lKES0UXaK5qh6pp5GLMgLueEc0IIhmFJ+24TvQ0on4TDBUvGvFsx+N69vJ8IRZq7kVzNqPolTDtaztBQGv0NPchd6u+eg9A/Dzp/8+wHyy7JqlWTYapglbobWgGEjmBsjB4GvnXlwObg0OPnWPHzPxV0djcNXROFbCs+LfSPI2fhbzLh6dzMVnf8nFntE/ZuM/mTdO391eBz/d+tUcGNdYWOC3Jo4z8tl35LR1X/v17aQP+hYLgrY46MDDoxX0ADOJSpg3JPXG9Q3YyjfYr+CTuTcZx+35v4lPuIkffgEnVOhHOggAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4ec04daac34557501e789d777d01317f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">33ccf8e2c34557501e789d777d013150</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>d93ca9aa-ad98-4305-8c74-f6b850cd933b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:32:05</sys_created_on>
+        <sys_id>bc5001aac34557501e789d777d013126</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:34:33</sys_updated_on>
+        <ui_id>57778267-f1ff-443a-bee4-39f9e422013d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1U22obMRD9FbPPy7IX2yR+CzGGPDSBtMlLGsSsNLYF2kslrWPX+N872tU6zqWpCYZSqN7mojPnjA562AZSBJNgiCJOzpMxz5IsS+M4PRsm+TjLk1RkgJgEYVBCgdSpkVdaULwC1bjEdntXC7AoWBLxRmss7W5HdSFNrWBz79sow5dSCaoHk4fHMKhBE6JFHUy2r0p2UyNTkKOii9OKNwWBDq6mhHEs2/72bU/3NX03g2Lh0Zl0SSo5PkkcBri2WAqkcXNQBsOggJJkVnoTTKxuKKERxE2pNvuOpSxtp7SAtZE/CX8Yu745kjTut7APmd9Qv5xKcryprazKLmMhV/3mKtUU5XUnwe0W59Aoe7DbxhAe1o6yI9ExnH9dVk+3/byZLFt1nq2qOKh9BNZqmTcWjXsOVNgupYC6luWC1bpayfYyUSmihaIgmqvqiWYauSgj4I53RAuCaEb5aZu+By2diC8EQ5d3rXj2o3FzOxmeMGs1t4JZ+1DUariWtb0g4BV6mrvQ2zUffWQAfv783geYz5ZdszTLRsM0YSu0FhQDydwCORh869yLq8GdwcFlV/ycib85GoPrjsaxEl5c/o0kb+MXOe/i0clcfPaXXOwZ/WM2/pN54/TD3+vgpVu/mgPjGgsL/N7EcSaIC6lB8dav7zd90rdYELTFQQceHq2gB5hJVMK8I6k3rh/AVn7A/gs+mXuTcdye/z/xCX/ix1+2uRPSOggAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bc5001aac34557501e789d777d013126"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">33ccf8e2c34557501e789d777d013150</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:18:50</sys_created_on>
+        <sys_id>f64db8e2c34557501e789d777d01319f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:18</sys_updated_on>
+        <ui_id>df4479b7-65b0-490e-8c38-6e9dc359044e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YW2/bOgz+K4Gf0xzZji/JW3GKDh12ToFe9tIUhizRjQZH9my5a06Q/z7KlhM3bb2cLkO3YS8BSInkR/KjLOVmZQluTa0gTByYTBwS24S4hIQeI6ELsRv4gUsZsYaWpAvAnQWwrOAo39O00orV6jrnVAGP7BGrigKkWq9xnYsyT+nyo9mGGjYXKcd1a3pzO7RyWqBHBYU1Xe0sqWUOUUpjSNHwJGPVAp0Ozk7Qx75oW+uLFu4ufB0DZW68R0IrcUnjIUMLHhRIDhgtoWkJQ2tBJWaZFUtrqooKFQVQfi7T5WbHXEjVJLqgD6X4D927jt6XAGbGTBE2YmQK1NYmEwzOcyUy2WgUjdO2cFlaLeS/TQa6tJDQKlWd0lYl+oNcQ9YgGoTJ5Tz7ctHGOxWyTs6gTTNG041ElSpEXCkodTcghbomC5rnQt5FeZHdi9oYoSxGdykKoyTNvmDMUtzJEWUa9wgLREenqD+p1R9pIXQS/6AbNF7XyUefKx23ScMAjuqcm4RxV8kKkatj9HkPBuF6aIgas97Ws22nG3dbnj5Ejut6Y8eO7kEpmkZURLpsjJbwlK7HZ4PrEgZ/N4uvY+6VRjCo2zbcG/0j46fZGNrWYiQb14a1dj9rjWYf2obkbWhrEP1ivP0WZWHsux7+BIlLbMcmIfhhyCaEstD3vbG7bTLGQ8RITWxSib635D3geXqJFZN3LSP3ANcaHht0g4sW3YuwDUvLNpRhqHMwhtr+L0rRSlzt1KbRfNjtzo/hsg53LcXnCs50930n9ick5Ec8IfHROHS9I8qAHIFve+Bxn3m2+938J3bfocfDZ4iUCEi7d4x24ekYdFZeNw6nOtSjQ3oPvE9G4tQAfikRMxC1uHNsH24oQkLeaCp+3/sG6yUDdA7vT1lVyB7uRnNR1i19kcOdHYfi8h7wW+P3Df5dKu+m1cNk9w+Tf2Imj71eKsAzpxfLJBcaX9nhc3PmQXksl+9uVqtSUSXYyKc+ixl1mDv2vMAjNgThhAdBwInt2tRdr2/Piwv4BEz9f8tnrudvAuJ1U7m9N1UplO1k7tGOzRvW2PW2x8zl9i5mjMxsjg/1pH270fw9XweslwfJZNt3XmE5qOq+aVczqwE5s6YzS2YSZtZwZuldkSZErcYdCG6zUOtW60auCmrM7Y64teV0WdY7SzYHjpSqtY80Dc+N/pB//FyaAIMTRP3Xleh81b5ds82/R1Vj/2wZ22dKm0lTN9H9pnkH+6aN/4zNzkMk2lze8ROGB9CrZ+n2K3lYIFXHFAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f64db8e2c34557501e789d777d01319f"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=33ccf8e2c34557501e789d777d013150"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=33ccf8e2c34557501e789d777d013150^sys_idNOT IN3c8081aac34557501e789d777d0131e4,b78efca6c34557501e789d777d013173"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">38e001eac34557501e789d777d0131b9</block>
+        <comment/>
+        <connected_to>d93ca9aa-ad98-4305-8c74-f6b850cd933b</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">33ccf8e2c34557501e789d777d013150</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:32:55</sys_created_on>
+        <sys_id>3c8081aac34557501e789d777d0131e4</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:25</sys_updated_on>
+        <ui_id>40d0b487-c83d-44b4-88db-eb52b8697deb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">34e001eac34557501e789d777d0131b5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">33ccf8e2c34557501e789d777d013150</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:24:22</sys_created_on>
+        <sys_id>b78efca6c34557501e789d777d013173</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:25</sys_updated_on>
+        <ui_id>d93ca9aa-ad98-4305-8c74-f6b850cd933b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8lUJnWaBejuVb0CJAgbYBmiCXNhBWJGUTpUiVpOy4hv+9Sz1sI3HQosixN3Go3Z0ZzWof6M61nbP3+tpasVLB8ttjGAjlMXzeBwoaHiwDqhUTTmhV9kAYbEB2/gIfmbCthN3DCaFrIZnhY7cWDNY4boLl/tmV27W8lFBxiYV3zgi1wnLB8FQTqOOCxjRN5mlCSLLI4mqeVnHCUuCQ4ntT4fuJ3LtPPRK+ytrPQ9xOk7RhnlZMwoA/Oa4Yx9E1SMvDoAHFwGmzOyKGA7tV8gSshXKD4gaerPiFvZM89y/WHDXS0Y7jsRytmlzSgvLb1hMcEAeVnCzUsmvUl0GHN5nX0El3ZnJnsR9vPWnPYqRU36319us08EaoXuB4KTUFeTyBQxuqznHrPwyXvMFGZQNti+aUrdEb0RcjlyZaSTxEtdRbHOqTEgH1xCP0CKIbxD/08AMY4VV8xjZYPNCswApa9qnCds6ghENvS/mz84QGgaOUcnADX7DUiNZd45wNH1kfwpeRPEvjfs/qLLsqqqvZPK/ILCsIny1oupjNecFomhcky3iE3FAdyNI6cPxw+N4RkrIBxQS8iPRbtX2LvSggr/OY5Jf3Iptf2osLG/H6MiR/WAb/+f5yFwgh/5fhfBmELYdQj9r64f+8C48++MMEO+SGcSosErn32MfpL+4vdhgAQc+hrTY/vIQTdvgNTvx9aQ8GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=33ccf8e2c34557501e789d777d013150"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=33ccf8e2c34557501e789d777d013150"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_33ccf8e2c34557501e789d777d013150"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_33ccf8e2c34557501e789d777d013150</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:17:04</sys_created_on>
+        <sys_id>38ec3026c34557501e789d777d0131f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:17:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_33ccf8e2c34557501e789d777d013150</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:17:04</sys_created_on>
+        <sys_id>74ec7026c34557501e789d777d013101</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:17:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_33ccf8e2c34557501e789d777d013150</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:17:04</sys_created_on>
+        <sys_id>b8ec7026c34557501e789d777d01310d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:17:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_33ccf8e2c34557501e789d777d013150"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_33ccf8e2c34557501e789d777d013150"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>vettal__board_approval</internal_name>
+        <label_cache>[{"name":"Updated_1.current.business_owner.email","label":"Trigger - Record Updated➛AI Use Case Record➛Business owner➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"68e5c281-327f-4368-80bc-c930e6e1d00c":["ah_to"]}},{"name":"Updated_1.current","label":"Trigger - Record Updated➛AI Use Case Record","reference":"x_2335421_vettal_ai_use_case","reference_display":"AI Use Case","type":"reference","base_type":"reference","usedInstances":{"df4479b7-65b0-490e-8c38-6e9dc359044e":["record"],"e060b1a0-c5a2-4d5d-adb7-ce6c9b00b5f8":["record"],"57778267-f1ff-443a-bee4-39f9e422013d":["record"],"230241e5-c6bc-4c1f-89e2-d1415fc06dd2":["record"]},"attributes":{}},{"name":"{{static.6a6cbca2c34557501e789d777d0131a3}}","label":"Vettal Governance Board","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"df4479b7-65b0-490e-8c38-6e9dc359044e":["approval_conditions"]}},{"name":"df4479b7-65b0-490e-8c38-6e9dc359044e.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"d93ca9aa-ad98-4305-8c74-f6b850cd933b":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Vettal - Board approval</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Vettal - Board approval">33ccf8e2c34557501e789d777d013150</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a402016ec34557501e789d777d0131cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:26</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=a402016ec34557501e789d777d0131cd"/>
+    <sys_variable_value action="delete_multiple" query="document_key=a402016ec34557501e789d777d0131cd"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=a402016ec34557501e789d777d0131cd"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=a402016ec34557501e789d777d0131cd^sys_idNOT IN6402016ec34557501e789d777d0131cf"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>a402016ec34557501e789d777d0131cd</id>
+        <name>Vettal - Board approval</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:26</sys_created_on>
+        <sys_id>6402016ec34557501e789d777d0131cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:26</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=6402016ec34557501e789d777d0131cf"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=a402016ec34557501e789d777d0131cd^sys_idNOT IN2002016ec34557501e789d777d0131f2,ac02016ec34557501e789d777d0131e5,ec02016ec34557501e789d777d0131d0"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Vettal - Board approval">a402016ec34557501e789d777d0131cd</model>
+        <model_id>a402016ec34557501e789d777d0131cd</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a402016ec34557501e789d777d0131cd</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:26</sys_created_on>
+        <sys_id>2002016ec34557501e789d777d0131f2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:26</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2002016ec34557501e789d777d0131f2"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Vettal - Board approval">a402016ec34557501e789d777d0131cd</model>
+        <model_id>a402016ec34557501e789d777d0131cd</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a402016ec34557501e789d777d0131cd</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:26</sys_created_on>
+        <sys_id>ac02016ec34557501e789d777d0131e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:26</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ac02016ec34557501e789d777d0131e5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Vettal - Board approval">a402016ec34557501e789d777d0131cd</model>
+        <model_id>a402016ec34557501e789d777d0131cd</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a402016ec34557501e789d777d0131cd</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:26</sys_created_on>
+        <sys_id>ec02016ec34557501e789d777d0131d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:26</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ec02016ec34557501e789d777d0131d0"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=a402016ec34557501e789d777d0131cd"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a402016ec34557501e789d777d0131cd"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=a402016ec34557501e789d777d0131cd^sys_idNOT INf002416ec34557501e789d777d013128"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">a402016ec34557501e789d777d0131cd</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:27</sys_created_on>
+        <sys_id>f002416ec34557501e789d777d013128</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:27</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=a402016ec34557501e789d777d0131cd^sys_idNOT IN6802416ec34557501e789d777d013123,6c02416ec34557501e789d777d013125,e002416ec34557501e789d777d013122,e002416ec34557501e789d777d013124"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">a402016ec34557501e789d777d0131cd</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>d93ca9aa-ad98-4305-8c74-f6b850cd933b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:27</sys_created_on>
+        <sys_id>6802416ec34557501e789d777d013123</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:27</sys_updated_on>
+        <ui_id>57778267-f1ff-443a-bee4-39f9e422013d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXWviQBT9KzLPEhKj0vpWFKHQbaHd+tIt4WbmqgOTj52ZWF3xv+9NMtGg0rXQF9m83a+Zc07OTd62TAo2Yn0UfnAbDHkYhGHP93s3/SAehnHQEyEgBqzLUkiQOjXyTAuKV6CKMrHdvuYCLIoo8HihNaZ2t6O6kCZXsJm5NsrwpVSC6mz09t5lOWg60aJmo+1R6VJICmJU1PrcYDrGaDd5GYuMFwnhimSTfHCTE1fp3E+oQkMlnMDvMlxbTAUSkDkog12WQEosM71hI6sLSmgE8ZSqzb5jKVNbE01gbeQfurnvl31zJGbcibAPIydQnZ5PwMILncxtofd6ZZKjqTUROIdC2XE7Vzc85VZmaT1iIVbNdKaKJH2sFWH7A1rvozAEAvOSZ4m8pjV/WWYfzw3IqUwrSRxFlXFQ+wis1TIubAlny1BhpXECeS7TRZTrbCWrYYKSeAtFgTdX2QfdaeQi9YCXuD1SFbwp5SdVegZaliR+0DE0vOsyszFjBcYcqJCG0e+iRFITcxSiSoVKgqhyQjnMtcztHV21Qgd813WmjwefOYzfHgzVOvNg/HXUC8NBvxdEK7QWVAQyKiXlYPDU/3f3nVeDnXFd/NoqXAC0WYWflQHOA3fbcJJ7aM92HuuC24XBt+3CzTXtgqNx9cvwrxXwe59+ZFtOqlxvWvY3Fhb4q/D9UBA64ofi1PXnm77m/gswNu6fSlTCnAHdWB8TQmcxqkkc2d8VOzNX3P8Ovm0HgqFfPVe0Cf/NX+H9L/cia8cMCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6802416ec34557501e789d777d013123"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">a402016ec34557501e789d777d0131cd</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>40d0b487-c83d-44b4-88db-eb52b8697deb</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:27</sys_created_on>
+        <sys_id>6c02416ec34557501e789d777d013125</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:27</sys_updated_on>
+        <ui_id>68e5c281-327f-4368-80bc-c930e6e1d00c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2XXW/bNhSG/wqha8OTv+PcZTGCBkhboM5aFEUhUCRlc6NIjaTiekH+ew8l6sN25tqNhyVoboLoUId8z+H7kPKX+4DT4DwY0rNwHCdDPAkH/UEYnvWn03gwTcKzyTTsERp0AolTBm9qRpR2z3dY5C4A/1JuMoHXH5sIWXJBNZPB+ZevnSDDGpIt08H5/dbQoasLHDMBr95ivWAWfahUbKuy68w9U0XylEkb8Sp44yeY+RF0PYMRSHKqwk7AvlkmKQM5CRaGdYIUS4qt0us6ohmm76VoAksuLUx5YYwiHFtmkF0yxFLMBVpxu0QYlcK6gZvvm+H/gLhB302VMOgBcVq5JJyCoqAVjnxLYfi6GU5m2OK51Tmxua47rThhpuwmZQnOhb1sx8oX3meWK1mmWByLKluJPJXvyiYG9QStncwNiGGZ640rFhaHwpP5Uq0+VGKvuCy66LsiFMGifkrmDGuyvOJMuK2WeRrDu50AW6t5nFsnE0wh4K1mnaiQ6taCN5lgxVamOMu4XESZVne8WBDkp92FgIduItQK8g1fyC4mrtYu7B7uXkF8VoQ/Ys1d4W9hGkh+6ARmbS4FNqYpH/of/Z079WUzNuW47KgwnEsmmmf2Apa6Y77Yh46nqTfd52c6bHzbmvOkRB2goCHKueFxRZ6mndhNOxe9Kwc8S70jWSod5VG6BX5siXhJDrJeXo3PWbiJz79g8zxwqSE4mJdNLv4b74NJTFQa2NdWLP4TTPyIhHA8juNxPJoMGh9OSUIncTLGEzJofLeC81OnWP8VFednC4feLg/+ZDiOiQO0VEzAmStyytCnStQ+nR6SWCk4xOQ2IaD0t6uiuzUh/SfdNqU1kVUINlOs4Y6pJblgcwPZJbaIG2Rgt7roViHuq2pldNBa5SjNjYXXLIxswLdxbQ2fL3feDj46e9QrLwLM0wM42n8R4MbYeBlZ1cLu/v6PDNQyGvW6JNfauSjODZfMmEitJNPdwmcPD2gX0OOSj+P4gJLqu03t1udxNbCbcrFF67wKelIH+0ktr64dUFtXVfh8oXkpTDjhgqe8MERJ8+kxoXs9xcINGxFy2o+1AxavDH15uavkGEMPf+7qeXX0i3N0b+9vajbe8FF8aksfsHpl6d+3PB0fberRq6l/EVOP9tuKbBjJ5PGfjNiWsT+rXKOLawQNRQTDnxU2SCrrvqShCYzuOv+QlCM/X35cQ4XGvK7gsaqOQWT8+iHzvxNyehzwXisl/c1zVdH1aQ/5A5avD/ly8R013sNLm4otB7+5fXvT+HfyxCN+PBoNxq8OfvIZn61on2qVZb62E5/zX78DcIUPFZAYAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6c02416ec34557501e789d777d013125"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">a402016ec34557501e789d777d0131cd</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:27</sys_created_on>
+        <sys_id>e002416ec34557501e789d777d013122</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:27</sys_updated_on>
+        <ui_id>df4479b7-65b0-490e-8c38-6e9dc359044e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YW2/iOBT+K8jPlHUICYG3qqirrnanUi/zUqrI2CfFo5BkYqdTFvHf9yR2SAZaBlaMVt3OSySfi/Odk+/zJQ8rIgUZk2EQ9WE06tOZQ6lLaeBxGrgwc4f+0GWcki5J2AIwMgee5gLHzywuSsNqdZ8JpkGETo8XeQ6JXq/RL6TKYrb8bMPQwucyFugn44fHLslYjjNqyMl4teU6FFLMZhBj6E2NaRujXmblWKS8WCCuUNbGP23mxHo6VxP0YFIJh3YJvGhIBCCOiMUKumTBEiwyzZdkrPMCDTkwcZ3Ey03EXCba1LlgL0r+jS92+2VcBFgYtz3YDEPbH2OOJkyzW5yZ6yLftCuVHJRpiYCIFbG+aNtMwHWmZZqYFM1mcZ2dxsUi+WQaQjYTtD5HoRAEZGWdJXJTVnQ7T7/d1CAvZVJ1xJYYp5zFmxHTOpezQpdwVgRiqFq8YFkmk6cwy9NnWSUjlEXvKcZBL4rTb/hOJZ+SHuMl7h52lfUu0T6pzJ9ZLssi/sJpMHndJWqpLmKmVFMK9jD8WpRITGG2hLDqgmlBmcdzmelzfMszWMzrrqX7jO/lFm+oZKZr2P4S9l3XG/Sd8Bm0ZnHIZFg2kjMFu6Q/v+rcK+hcGOdx/D8AY83/OwtyC7NlfzUMK9/35K/SOp+Mw3Lf2c99a2nIb1jzCvcD+o64b8t69+T/Ee9h4LsePoaRS52+QwPwg4CPKOOB73sDt+EQIsAakN/4qRXO3SjgBEv7ATBqap9bHJ2bGsebAC3dFX6Y5GmL6re10dK8fyTN317jHf8jEb2Qd1tdNpadPv8cRZSvu0/k1wKuSh75/Zk/ooE4ExGdnQ0C1ztjHOgZ+I4HnvC557g/QUXU2bcyi+AVkkYS4vahqXbsiqnlOU5UB6DaEdWlhfUWXCupavjaDlLlb+0gp5NWQOl70tZHOkDxvWSD1kbyJS3yZI8CwrlUFTPeVEIr4jhFHACyVsQfBuW2ILbB/xs9uL/08P/Xw8DbS7XW4XzDap4mQpaIVUsVZmUGdZ4sf39YrZRmWvKez3w+46zP3YHnDT3qwDAYieFwKKjjOsxdrx+v8xv4Alwfn/nKreU/AXGctg9o+ObvQBGD+tEHsMpuTpU2qa3u5ixqnVbhg1P9L3hnAv8otya+l2vRqOGWKLBBTLd/GKymxMCekvGUJGkCU9KdkjIqLMlVmTECwW0clW21NuMiZzbdaQ2bXMGWqopUfA4CmVlZv7OElRSs/RT/5g7oSK2+SQGdiWnJbpPqK1uN03RF7uyrtzagmum3O9neX72T7a+DX+I7xQUt3FxhcPPEte+Einz8B8G/5hewFgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e002416ec34557501e789d777d013122"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">a402016ec34557501e789d777d0131cd</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>40d0b487-c83d-44b4-88db-eb52b8697deb</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:27</sys_created_on>
+        <sys_id>e002416ec34557501e789d777d013124</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:27</sys_updated_on>
+        <ui_id>230241e5-c6bc-4c1f-89e2-d1415fc06dd2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy27iMBT9FeQ1ihICqGVXgZAqdVqpnbLpVNHFvgGPnMfYDoVB/PvcJE5AgPqQukHD7r7sc07OxS9bJgUbsT4KP7gOhjwMwrDn+72rfjAfhvOgJ0JADFiXpZAgdWrkmRYUr0AVZWK7fc4FWBRR4PFCa0ztbkd1IU2uYDNzbZThS6kE1dno5bXLctB0okXNRtuj0mchKZijotbHBtMxRrvJy1hkvEgIVySb5J2bnLhK53ZCFRoq4QR+l+HaYiqQgMSgDHZZAimxzPSGjawuKKERxEOqNm3HUqa2JprA2si/dHPfL/tiJGbcidCGkROoTscTsPBEJ3Nb6FavTHI0tSYCYyiUHR/m6oaH3MosrUcszFUznakiSe9rRVh7wMH3KAyBwLzkWSKvacVPy+ztsQE5lWkliaOoMg6qjcBaLeeFLeFsGSqsNE4gz2W6iHKdrWQ1TFASb6Eo8GKVvdGdRi5SD3iJ2yNVwZtSflKlZ6BlSeIHHUPDuy4zGzNWYMyeCmkY/SlKJDUxRyGqVKgkiConlMNcy9ze0FUrdMB3XWf6+eA9h/HrvaEOztwbfx31wnDQ7wXRCq0FFYGMSkk5GDz1/81t59lgZ1wXv7YKnwDarMLPygDngbttOMndHc527uuC24XBt+3C1SXtgqNx8cvw0Qr4vXf/ZA+cVLneHNjfWFjgr8L3Q3Lrb+T0Apy6/nzT19z/CYyN+6cSlTBnQDfWx4TQWYxqEkf2d8XOzBXb5+DbdiAY+tXvgjbhv3kVXv8BapoD8wwJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e002416ec34557501e789d777d013124"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=a402016ec34557501e789d777d0131cd"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=a402016ec34557501e789d777d0131cd^sys_idNOT INa002416ec34557501e789d777d01311e,a402416ec34557501e789d777d013120"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">34e001eac34557501e789d777d0131b5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">a402016ec34557501e789d777d0131cd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:27</sys_created_on>
+        <sys_id>a002416ec34557501e789d777d01311e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:27</sys_updated_on>
+        <ui_id>d93ca9aa-ad98-4305-8c74-f6b850cd933b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0PPjpG/0jhvJaUw6FZYS1+2Yq4luRGTLc+Sk2Ym/31XtuOENmMr6+PerCPdq3OO7sEd0a2tW2vu9aUx8qkiy6+PHpGVw/C7IxWUgiwJ0xWXVuoq6wGPbEC1bgM/uTS1gt3DEWFrqXgjxm41NFhjRUOW3YstybGgoFAEKQtYFM6jkNJwEQf5PMqDkEcgIMKGCnKh8OjqQOPDTY94v+Vnd7XDjW1k9TSub8YudwdQN9yxCqhHxLMVFRfIpwBlhEdKqDhY3ewmpBHAbyt1BNaysoPgEp6N/IkXhkniDhYCJbLRjWmZjU4NcHEFFpBKy2zbTMZpyYQZzOGigFbZ1Sk2HLitndShxEKuDtVatWX1eXCETA1OHqY1SELUTqmjPuoo7tZ6++XA8lpWvSvjptIM1LQCi97lrXV8OiKUKLFRVkJdo6NZ3eiN7IuRS+k/KVz4hdJbvNRNlw/MEffRWPCvEb/q4QdopFPxCdtg8UAzByNZ1k8itkObBNl7xOzMSoExR5HobvajdRQHyaO4bPDHlbBG1vYSb96IUcfeez3YJzPddbyI44s0v5jNk5zO4pSK2YJFi9lcpJxFSUrjWPjIFvWCyowFK/b7by2lER9QHKRXwXivtm9LVwpJkQQ0OZ+ueH4uXWdy9cZIhX+IlHvPv0wUpfR/pP45UtJkQxBGbf3l75ioRxef4c7JayYNUrt32MfDH8Vt7HC4JDuFtrr57kQdsf0vEFVKF5sGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">38e001eac34557501e789d777d0131b9</block>
+        <comment/>
+        <connected_to>d93ca9aa-ad98-4305-8c74-f6b850cd933b</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Vettal - Board approval">a402016ec34557501e789d777d0131cd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:27</sys_created_on>
+        <sys_id>a402416ec34557501e789d777d013120</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:27</sys_updated_on>
+        <ui_id>40d0b487-c83d-44b4-88db-eb52b8697deb</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=a402016ec34557501e789d777d0131cd"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=a402016ec34557501e789d777d0131cd"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_a402016ec34557501e789d777d0131cd"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a402016ec34557501e789d777d0131cd</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:26</sys_created_on>
+        <sys_id>2802016ec34557501e789d777d0131ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:26</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a402016ec34557501e789d777d0131cd</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:26</sys_created_on>
+        <sys_id>a402016ec34557501e789d777d0131e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:26</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a402016ec34557501e789d777d0131cd</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:26</sys_created_on>
+        <sys_id>e002016ec34557501e789d777d0131f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:26</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_a402016ec34557501e789d777d0131cd"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_a402016ec34557501e789d777d0131cd"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>33ccf8e2c34557501e789d777d013150</sys_id>
+        <latest_snapshot>a402016ec34557501e789d777d0131cd</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=33ccf8e2c34557501e789d777d013150^sys_idNOT IN3402416ec34557501e789d777d01315b"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan/>
+        <plan_id>33ccf8e2c34557501e789d777d013150</plan_id>
+        <snapshot>a402016ec34557501e789d777d0131cd</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 01:39:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3402416ec34557501e789d777d01315b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 01:39:28</sys_updated_on>
+        <trigger display_value="">7802416ec34557501e789d777d013158</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=33ccf8e2c34557501e789d777d013150"/>
+</record_update>

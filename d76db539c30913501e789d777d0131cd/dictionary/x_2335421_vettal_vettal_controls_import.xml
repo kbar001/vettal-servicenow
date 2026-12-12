@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="9601d796c34917501e789d777d0131b1" extends="sys_import_set_row" label="Vettal Controls Import" max_length="40" name="x_2335421_vettal_vettal_controls_import" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Description" label="Description" max_length="81" name="u_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Name" label="Name" max_length="54" name="u_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=NIST function" label="NIST function" max_length="40" name="u_nist_function" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Required for" label="Required for" max_length="40" name="u_required_for" type="string"/>
+    </element>
+</database>

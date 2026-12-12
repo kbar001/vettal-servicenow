@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 20:56:47</sys_created_on>
+        <sys_id>c051882ec38d17501e789d777d013163</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>RiskScorer.x_2335421_vettal.analyst</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_security_acl display_value="RiskScorer">4851482ec38d17501e789d777d013170</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_c051882ec38d17501e789d777d013163</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 20:56:47</sys_updated_on>
+        <sys_user_role display_value="x_2335421_vettal.analyst" name="x_2335421_vettal.analyst">ddcb6756c30d17501e789d777d0131c0</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

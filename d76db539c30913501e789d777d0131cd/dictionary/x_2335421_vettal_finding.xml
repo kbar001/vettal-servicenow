@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6daffd3dc30913501e789d777d0131f2" extends="task" label="Finding" max_length="40" name="x_2335421_vettal_finding" type="collection">
+        <element label="Remediation plan" max_length="4000" name="remediation_plan" type="string"/>
+        <element choice="1" label="Severity" max_length="40" name="severity" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Medium" sequence="20" value="medium"/>
+                <element inactive_on_update="false" label="High" sequence="30" value="high"/>
+                <element inactive_on_update="false" label="Low" sequence="10" value="low"/>
+            </choice>
+        </element>
+        <element label="Use Case" mandatory="true" max_length="32" name="use_case" reference="x_2335421_vettal_ai_use_case" type="reference"/>
+        <element label="Attestation" max_length="32" name="attestation" reference="x_2335421_vettal_control" type="reference"/>
+    </element>
+</database>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_2335421_vettal.requester" name="x_2335421_vettal.requester">6e7baf16c30d17501e789d777d013105</contains>
+        <role display_value="x_2335421_vettal.analyst" name="x_2335421_vettal.analyst">ddcb6756c30d17501e789d777d0131c0</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 19:25:46</sys_created_on>
+        <sys_id>f27cab96c30d17501e789d777d01317a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2335421_vettal.requester.x_2335421_vettal.analyst</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_user_role_contains_f27cab96c30d17501e789d777d01317a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 19:25:46</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name/>
+        <active>true</active>
+        <client>true</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition/>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_icon/>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>true</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_button_icon/>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Preview risk tier</name>
+        <onclick>previewTier()</onclick>
+        <order>100</order>
+        <script><![CDATA[function previewTier() {
+    var fields = ['prohibited_practice', 'uses_personal_data', 'uses_sensitive_data',
+        'decisions_about_people', 'customer_facing', 'vendor_trains_on_data',
+        'human_review', 'explainable'];
+    var ga = new GlideAjax('x_2335421_vettal.RiskScorer');
+    ga.addParam('sysparm_name', 'getTier');
+    for (var i = 0; i < fields.length; i++) {
+        ga.addParam('sysparm_' + fields[i], g_form.getValue(fields[i]));
+    }
+    ga.getXMLAnswer(function (answer) {
+        var r = JSON.parse(answer);
+        g_form.addInfoMessage('Estimated tier: ' + r.tier + ' (score ' + r.score + ')');
+    });
+}]]></script>
+        <show_form_icon_only>false</show_form_icon_only>
+        <show_insert>true</show_insert>
+        <show_list_icon_only>false</show_list_icon_only>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 00:51:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0b56302ac30557501e789d777d013192</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Preview risk tier</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_ui_action_0b56302ac30557501e789d777d013192</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 00:51:30</sys_updated_on>
+        <table>x_2335421_vettal_risk_assessment</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>

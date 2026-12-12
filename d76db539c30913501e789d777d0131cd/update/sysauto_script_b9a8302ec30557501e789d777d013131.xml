@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time>1970-01-01 00:00:00</entered_time>
+        <max_drift/>
+        <name>Vettal - Daily checks</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month>1</run_month>
+        <run_period/>
+        <run_start>2026-12-12 00:58:34</run_start>
+        <run_time>1970-01-01 10:00:00</run_time>
+        <run_type>daily</run_type>
+        <run_weekinmonth>1</run_weekinmonth>
+        <script><![CDATA[var today = new GlideDate();
+
+// 1. Flag overdue attestations and fire the event
+var att = new GlideRecord('x_2335421_vettal_control_attestation');
+att.addQuery('status', 'pending');
+att.addQuery('due_date', '<', today);
+att.query();
+while (att.next()) {
+    att.status = 'overdue';
+    att.update();
+    gs.eventQueue('x_2335421_vettal.attestation.overdue', att, att.owner.email.toString(), att.use_case.number.toString());
+}
+
+// 2. Start a new attestation round when a use case is due for review
+var uc = new GlideRecord('x_2335421_vettal_ai_use_case');
+uc.addQuery('stage', 'monitoring');
+uc.addQuery('next_review', '<=', today);
+uc.query();
+while (uc.next()) {
+    uc.stage = 'approved';   // business rule 4 creates the new round
+    uc.update();
+}]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 00:59:02</sys_created_on>
+        <sys_id>b9a8302ec30557501e789d777d013131</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Vettal - Daily checks</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sysauto_script_b9a8302ec30557501e789d777d013131</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 00:59:02</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

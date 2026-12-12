@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 20:05:37</sys_created_on>
+        <sys_id>b0857396c34d17501e789d777d0131dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_2335421_vettal.board</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_security_acl display_value="x_2335421_vettal_risk_assessment.analyst_notes">ad45bb96c34d17501e789d777d0131cb</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_b0857396c34d17501e789d777d0131dd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 20:05:37</sys_updated_on>
+        <sys_user_role display_value="x_2335421_vettal.board" name="x_2335421_vettal.board">55ebebdec3c917501e789d777d01318e</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
