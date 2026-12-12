@@ -23,7 +23,8 @@ RiskScorer.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
             if (answers[this.FIELDS[i]]) score += this.WEIGHTS[i];
         }
         score = Math.max(score, 0);
-        var tier = score >= 50 ? 'high' : (score >= 20 ? 'limited' : 'minimal');
+        var high = parseInt(gs.getProperty('x_2335421_vettal.high_threshold', '50'), 10);
+var tier = score >= high ? 'high' : (score >= 20 ? 'limited' : 'minimal');
         return { score: score, tier: tier };
     },
 
@@ -51,13 +52,13 @@ RiskScorer.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 20:56:46</sys_created_on>
         <sys_id>1eb088eac38d17501e789d777d01316d</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>RiskScorer</sys_name>
         <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
         <sys_update_name>sys_script_include_1eb088eac38d17501e789d777d01316d</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 20:56:46</sys_updated_on>
+        <sys_updated_on>2026-12-12 02:07:53</sys_updated_on>
     </sys_script_include>
 </record_update>
