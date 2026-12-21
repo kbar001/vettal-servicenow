@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties_category_m2m">
+    <sys_properties_category_m2m action="INSERT_OR_UPDATE">
+        <category display_value="Vettal Settings">52a8456ac38557501e789d777d01313c</category>
+        <order>100</order>
+        <property display_value="x_2335421_vettal.high_threshold" name="x_2335421_vettal.high_threshold">fbb709e6c38557501e789d777d0131e4</property>
+        <sys_class_name>sys_properties_category_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 02:08:55</sys_created_on>
+        <sys_id>d4c8cde6c38557501e789d777d0131f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2335421_vettal.high_threshold.Vettal Settings</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_properties_category_m2m_d4c8cde6c38557501e789d777d0131f3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 02:08:55</sys_updated_on>
+    </sys_properties_category_m2m>
+</record_update>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Score at or above this is high risk</description>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_2335421_vettal.high_threshold</name>
+        <read_roles/>
+        <suffix>high_threshold</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 02:05:12</sys_created_on>
+        <sys_id>fbb709e6c38557501e789d777d0131e4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2335421_vettal.high_threshold</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_properties_fbb709e6c38557501e789d777d0131e4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 02:05:12</sys_updated_on>
+        <type>integer</type>
+        <value>50</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=fbb709e6c38557501e789d777d0131e4"/>
+</record_update>
