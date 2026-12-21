@@ -3,17 +3,92 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>number</element>
-            <list_id display_value="x_2335421_vettal_risk_assessment" element="NULL" name="x_2335421_vettal_risk_assessment" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">3a515a0ac38593501e789d777d013178</list_id>
+            <list_id display_value="x_2335421_vettal_risk_assessment" element="NULL" name="x_2335421_vettal_risk_assessment" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">a6a753a9c391db901e789d777d01319a</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>0</position>
             <sum>false</sum>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-10 18:09:10</sys_created_on>
-            <sys_id>b6515a0ac38593501e789d777d013179</sys_id>
+            <sys_created_on>2026-12-21 20:15:04</sys_created_on>
+            <sys_id>2aa753a9c391db901e789d777d01319b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-10 18:09:10</sys_updated_on>
+            <sys_updated_on>2026-12-21 20:15:04</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>use_case</element>
+            <list_id display_value="x_2335421_vettal_risk_assessment" element="NULL" name="x_2335421_vettal_risk_assessment" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">a6a753a9c391db901e789d777d01319a</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-21 20:15:04</sys_created_on>
+            <sys_id>aea753a9c391db901e789d777d01319b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-21 20:15:04</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>use_case.short_description</element>
+            <list_id display_value="x_2335421_vettal_risk_assessment" element="NULL" name="x_2335421_vettal_risk_assessment" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">a6a753a9c391db901e789d777d01319a</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-21 20:15:04</sys_created_on>
+            <sys_id>26a753a9c391db901e789d777d01319c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-21 20:15:04</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>score</element>
+            <list_id display_value="x_2335421_vettal_risk_assessment" element="NULL" name="x_2335421_vettal_risk_assessment" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">a6a753a9c391db901e789d777d01319a</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-21 20:15:04</sys_created_on>
+            <sys_id>aaa753a9c391db901e789d777d01319c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-21 20:15:04</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>tier</element>
+            <list_id display_value="x_2335421_vettal_risk_assessment" element="NULL" name="x_2335421_vettal_risk_assessment" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">a6a753a9c391db901e789d777d01319a</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-21 20:15:04</sys_created_on>
+            <sys_id>22a753a9c391db901e789d777d01319d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-21 20:15:04</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>status</element>
+            <list_id display_value="x_2335421_vettal_risk_assessment" element="NULL" name="x_2335421_vettal_risk_assessment" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">a6a753a9c391db901e789d777d01319a</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-21 20:15:04</sys_created_on>
+            <sys_id>a6a753a9c391db901e789d777d01319d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-21 20:15:04</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
@@ -27,10 +102,10 @@
             <sum>false</sum>
             <sys_class_name>sys_ui_list</sys_class_name>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-10 18:09:10</sys_created_on>
+            <sys_created_on>2026-12-21 20:15:04</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>3a515a0ac38593501e789d777d013178</sys_id>
+            <sys_id>a6a753a9c391db901e789d777d01319a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2335421_vettal_risk_assessment</sys_name>
             <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
@@ -38,7 +113,7 @@
             <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
             <sys_update_name>sys_ui_list_x_2335421_vettal_risk_assessment_null</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-10 18:09:10</sys_updated_on>
+            <sys_updated_on>2026-12-21 20:15:04</sys_updated_on>
             <sys_user/>
             <view display_value="Default view" name="NULL">Default view</view>
             <view_name/>
