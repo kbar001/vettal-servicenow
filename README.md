@@ -4,7 +4,7 @@ Vettal is a scoped ServiceNow application that gives every AI tool a company wan
 
 Companies adopt AI tools faster than anyone can check them. Most don't know which teams use AI, on what data, or with what safeguards. Vettal builds that inventory and puts a proportional review around it: low-risk tools are approved quickly, high-risk tools go to a governance board, and every approved tool is monitored with control attestations.
 
-![AI use case register](screenshots/5-ai-use-cases.png)
+![AI use case register](Screenshots/5-ai-use-cases.png)
 
 ## How it works
 
@@ -41,7 +41,7 @@ Each "yes" adds or subtracts points. The total sets the tier.
 
 The high-risk threshold is a system property that an admin can change without touching code.
 
-![Scored risk assessment](screenshots/3-risk-assessment.png)
+![Scored risk assessment](Screenshots/3-risk-assessment.png)
 
 ## Framework alignment
 
@@ -51,7 +51,7 @@ The high-risk threshold is a system property that an admin can change without to
 
 The point-based scoring is a simplified teaching model. Under the EU AI Act, a system's tier depends on its intended use, so in a real program the analyst confirms or overrides the tier with a documented note.
 
-![Control attestations mapped to NIST AI RMF](screenshots/6-control-attestations.png)
+![Control attestations mapped to NIST AI RMF](Screenshots/6-control-attestations.png)
 
 ## Roles and security
 
