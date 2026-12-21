@@ -14,12 +14,12 @@
         <mobile_title>Risk Assessments</mobile_title>
         <mobile_view_name>Mobile</mobile_view_name>
         <name>x_2335421_vettal_risk_assessment</name>
-        <order/>
+        <order>910</order>
         <override_menu_roles>false</override_menu_roles>
         <query/>
         <report/>
         <require_confirmation>true</require_confirmation>
-        <roles>x_2335421_vettal.risk_assessment_user</roles>
+        <roles>x_2335421_vettal.analyst</roles>
         <route/>
         <screen/>
         <sys_class_name>sys_app_module</sys_class_name>
@@ -28,7 +28,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>db3f313dc30913501e789d777d013180</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Risk Assessments</sys_name>
         <sys_overrides/>
         <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
@@ -36,7 +36,7 @@
         <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
         <sys_update_name>sys_app_module_db3f313dc30913501e789d777d013180</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-09 22:11:31</sys_updated_on>
+        <sys_updated_on>2026-12-21 19:10:59</sys_updated_on>
         <timeline_page/>
         <title>Risk Assessments</title>
         <uncancelable>false</uncancelable>
