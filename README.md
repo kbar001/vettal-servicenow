@@ -31,6 +31,7 @@ Each "yes" adds or subtracts points. The total sets the tier.
 | Human reviews outputs | −15 |
 | Outputs can be explained | −10 |
 | Prohibited practice (e.g., social scoring) | Unacceptable |
+| Used for hiring, credit, housing or similar decisions | Always High |
 
 | Score | Tier | Path | Controls to attest |
 | --- | --- | --- | --- |
@@ -38,6 +39,8 @@ Each "yes" adds or subtracts points. The total sets the tier.
 | 50+ | High | Governance board | 10 |
 | 20–49 | Limited | Approved | 7 |
 | Under 20 | Minimal | Approved | 3 |
+
+Some uses are high risk by category, whatever the point total. A tool used for hiring, credit, housing or similar decisions about people is always tiered High and goes to the board, even if its score is under 50.
 
 The high-risk threshold is a system property that an admin can change without touching code.
 
@@ -57,12 +60,14 @@ The point-based scoring is a simplified teaching model. Under the EU AI Act, a s
 
 | Role | Can do |
 | --- | --- |
-| Requester | Submit requests, see their own, complete their own attestations |
+| Requester | Submit requests, see their own, complete their own attestations. Cannot create, edit or delete risk assessments or findings |
 | Analyst | Assess every request, set tiers, raise findings |
-| Board | Approve or reject high-risk requests |
-| Admin | Everything, including the control library and settings |
+| Board | Read risk assessments, and approve or reject high-risk requests |
+| Admin | Everything, including the control library and settings. Only admins can delete records |
 
 Access is enforced with record- and field-level ACLs. The navigation menu is role-based, so each person sees only the links for their job.
+
+**Segregation of duties:** the person who requests an AI tool can't assess or approve it. Requesters and analysts get their table access through separate roles, so a requester can't fill in low-risk answers on their own request.
 
 ## Built with
 
