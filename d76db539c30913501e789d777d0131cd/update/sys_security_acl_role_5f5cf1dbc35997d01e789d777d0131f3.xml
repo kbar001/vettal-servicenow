@@ -2,17 +2,17 @@
     <sys_security_acl_role action="INSERT_OR_UPDATE">
         <sys_class_name>sys_security_acl_role</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-09 22:13:43</sys_created_on>
-        <sys_id>afbff17dc30913501e789d777d01310e</sys_id>
+        <sys_created_on>2026-12-27 00:05:41</sys_created_on>
+        <sys_id>5f5cf1dbc35997d01e789d777d0131f3</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>x_2335421_vettal_finding.x_2335421_vettal.finding_user</sys_name>
+        <sys_name>x_2335421_vettal_finding.x_2335421_vettal.admin</sys_name>
         <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
         <sys_policy/>
         <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
         <sys_security_acl display_value="x_2335421_vettal_finding">23bff17dc30913501e789d777d013108</sys_security_acl>
-        <sys_update_name>sys_security_acl_role_afbff17dc30913501e789d777d01310e</sys_update_name>
+        <sys_update_name>sys_security_acl_role_5f5cf1dbc35997d01e789d777d0131f3</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-09 22:13:43</sys_updated_on>
-        <sys_user_role display_value="x_2335421_vettal.finding_user" name="x_2335421_vettal.finding_user">2fbfb17dc30913501e789d777d013197</sys_user_role>
+        <sys_updated_on>2026-12-27 00:05:41</sys_updated_on>
+        <sys_user_role display_value="x_2335421_vettal.admin" name="x_2335421_vettal.admin">936db539c30913501e789d777d0131db</sys_user_role>
     </sys_security_acl_role>
 </record_update>

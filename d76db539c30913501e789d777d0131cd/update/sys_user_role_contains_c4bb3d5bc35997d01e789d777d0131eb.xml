@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
     <sys_user_role_contains action="INSERT_OR_UPDATE">
         <contains display_value="x_2335421_vettal.risk_assessment_user" name="x_2335421_vettal.risk_assessment_user">1b3f79f9c30913501e789d777d0131d8</contains>
-        <role display_value="x_2335421_vettal.requester" name="x_2335421_vettal.requester">6e7baf16c30d17501e789d777d013105</role>
+        <role display_value="x_2335421_vettal.analyst" name="x_2335421_vettal.analyst">ddcb6756c30d17501e789d777d0131c0</role>
         <sys_class_name>sys_user_role_contains</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-11 19:24:51</sys_created_on>
-        <sys_id>1d4c2796c30d17501e789d777d01318d</sys_id>
+        <sys_created_on>2026-12-27 00:02:35</sys_created_on>
+        <sys_id>c4bb3d5bc35997d01e789d777d0131eb</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>x_2335421_vettal.risk_assessment_user.x_2335421_vettal.requester</sys_name>
+        <sys_name>x_2335421_vettal.risk_assessment_user.x_2335421_vettal.analyst</sys_name>
         <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
         <sys_policy/>
         <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
-        <sys_update_name>sys_user_role_contains_1d4c2796c30d17501e789d777d01318d</sys_update_name>
+        <sys_update_name>sys_user_role_contains_c4bb3d5bc35997d01e789d777d0131eb</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 19:24:51</sys_updated_on>
+        <sys_updated_on>2026-12-27 00:02:35</sys_updated_on>
     </sys_user_role_contains>
 </record_update>

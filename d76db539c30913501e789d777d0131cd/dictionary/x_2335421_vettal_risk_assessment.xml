@@ -27,6 +27,7 @@
             </choice>
         </element>
         <element label="Analyst notes" max_length="4000" name="analyst_notes" type="string"/>
+        <element label="Used for hiring, credit, housing or similar decisions" max_length="40" name="high_impact_use" type="string"/>
         <element label="Score" max_length="40" name="score" read_only="true" read_only_option="display_read_only" type="integer"/>
         <index name="index">
             <element name="assessor"/>

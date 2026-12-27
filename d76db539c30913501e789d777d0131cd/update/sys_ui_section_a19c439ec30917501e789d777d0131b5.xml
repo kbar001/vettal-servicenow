@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
     <sys_ui_section caption="Questions" section_id="a19c439ec30917501e789d777d0131b5" sys_domain="global" table="x_2335421_vettal_risk_assessment" version="3" view="">
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>.begin_split</element>
+            <element>prohibited_practice</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-11 17:07:45</sys_created_on>
-            <sys_id>01ec839ec30917501e789d777d0131d9</sys_id>
+            <sys_created_on>2026-12-27 00:16:07</sys_created_on>
+            <sys_id>9ace7513c39997d01e789d777d013179</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-11 17:07:45</sys_updated_on>
-            <sys_user/>
-            <type>.begin_split</type>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>prohibited_practice</element>
-            <position>1</position>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-11 17:07:45</sys_created_on>
-            <sys_id>8dec839ec30917501e789d777d0131d9</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-11 17:07:45</sys_updated_on>
+            <sys_updated_on>2026-12-27 00:16:07</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>uses_personal_data</element>
-            <position>2</position>
+            <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-11 17:07:45</sys_created_on>
-            <sys_id>0dec839ec30917501e789d777d0131da</sys_id>
+            <sys_created_on>2026-12-27 00:16:07</sys_created_on>
+            <sys_id>d2ce7513c39997d01e789d777d01317b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-11 17:07:45</sys_updated_on>
+            <sys_updated_on>2026-12-27 00:16:07</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>uses_sensitive_data</element>
-            <position>3</position>
+            <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-11 17:07:45</sys_created_on>
-            <sys_id>89ec839ec30917501e789d777d0131db</sys_id>
+            <sys_created_on>2026-12-27 00:16:07</sys_created_on>
+            <sys_id>52ce7513c39997d01e789d777d01317c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-11 17:07:45</sys_updated_on>
+            <sys_updated_on>2026-12-27 00:16:07</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>decisions_about_people</element>
-            <position>4</position>
+            <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-11 17:07:45</sys_created_on>
-            <sys_id>09ec839ec30917501e789d777d0131dc</sys_id>
+            <sys_created_on>2026-12-27 00:16:07</sys_created_on>
+            <sys_id>dece7513c39997d01e789d777d01317c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-11 17:07:45</sys_updated_on>
+            <sys_updated_on>2026-12-27 00:16:07</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>high_impact_use</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 00:16:08</sys_created_on>
+            <sys_id>5ece7513c39997d01e789d777d01317d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 00:16:08</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -74,13 +74,13 @@
             <element>.split</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-11 17:07:45</sys_created_on>
-            <sys_id>85ec839ec30917501e789d777d0131dd</sys_id>
+            <sys_created_on>2026-12-27 00:16:08</sys_created_on>
+            <sys_id>dace7513c39997d01e789d777d01317e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-11 17:07:45</sys_updated_on>
+            <sys_updated_on>2026-12-27 00:16:08</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
@@ -88,13 +88,13 @@
             <element>customer_facing</element>
             <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-11 17:07:45</sys_created_on>
-            <sys_id>05ec839ec30917501e789d777d0131de</sys_id>
+            <sys_created_on>2026-12-27 00:16:08</sys_created_on>
+            <sys_id>5ace7513c39997d01e789d777d01317f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-11 17:07:45</sys_updated_on>
+            <sys_updated_on>2026-12-27 00:16:08</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -102,13 +102,13 @@
             <element>vendor_trains_on_data</element>
             <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-11 17:07:45</sys_created_on>
-            <sys_id>81ec839ec30917501e789d777d0131df</sys_id>
+            <sys_created_on>2026-12-27 00:16:08</sys_created_on>
+            <sys_id>d6ce7513c39997d01e789d777d013180</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-11 17:07:45</sys_updated_on>
+            <sys_updated_on>2026-12-27 00:16:08</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -116,13 +116,13 @@
             <element>human_review</element>
             <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-11 17:07:45</sys_created_on>
-            <sys_id>01ec839ec30917501e789d777d0131e0</sys_id>
+            <sys_created_on>2026-12-27 00:16:08</sys_created_on>
+            <sys_id>56ce7513c39997d01e789d777d013181</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-11 17:07:45</sys_updated_on>
+            <sys_updated_on>2026-12-27 00:16:08</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -130,29 +130,15 @@
             <element>explainable</element>
             <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-11 17:07:45</sys_created_on>
-            <sys_id>8dec839ec30917501e789d777d0131e0</sys_id>
+            <sys_created_on>2026-12-27 00:16:08</sys_created_on>
+            <sys_id>d2ce7513c39997d01e789d777d013182</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-11 17:07:45</sys_updated_on>
+            <sys_updated_on>2026-12-27 00:16:08</sys_updated_on>
             <sys_user/>
             <type/>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>.end_split</element>
-            <position>10</position>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-11 17:07:45</sys_created_on>
-            <sys_id>41ec8b9ec30917501e789d777d0131cd</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="Questions" display_value="Questions" name="x_2335421_vettal_risk_assessment" sys_domain="global" view="Default view">a19c439ec30917501e789d777d0131b5</sys_ui_section>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-11 17:07:45</sys_updated_on>
-            <sys_user/>
-            <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
             <caption>Questions</caption>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="DELETE">
+        <contains display_value="x_2335421_vettal.finding_user" name="x_2335421_vettal.finding_user">2fbfb17dc30913501e789d777d013197</contains>
+        <role display_value="x_2335421_vettal.requester" name="x_2335421_vettal.requester">6e7baf16c30d17501e789d777d013105</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 19:24:51</sys_created_on>
+        <sys_id>d14c2796c30d17501e789d777d013186</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2335421_vettal.finding_user.x_2335421_vettal.requester</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_user_role_contains_d14c2796c30d17501e789d777d013186</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 19:24:51</sys_updated_on>
+    </sys_user_role_contains>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Vettal">d76db539c30913501e789d777d0131cd</application>
+        <file_path/>
+        <instance_id>0cb504e73b7c5f5416e44a8aa4e45ae9</instance_id>
+        <instance_name>dev503115</instance_name>
+        <name>sys_user_role_contains_d14c2796c30d17501e789d777d013186</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains"><sys_user_role_contains action="INSERT_OR_UPDATE"><contains display_value="x_2335421_vettal.finding_user" name="x_2335421_vettal.finding_user">2fbfb17dc30913501e789d777d013197</contains><role display_value="x_2335421_vettal.requester" name="x_2335421_vettal.requester">6e7baf16c30d17501e789d777d013105</role><sys_class_name>sys_user_role_contains</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 19:24:51</sys_created_on><sys_id>d14c2796c30d17501e789d777d013186</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2335421_vettal.finding_user.x_2335421_vettal.requester</sys_name><sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package><sys_policy/><sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope><sys_update_name>sys_user_role_contains_d14c2796c30d17501e789d777d013186</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 19:24:51</sys_updated_on></sys_user_role_contains></record_update>]]></payload>
+        <payload_hash>2024474355</payload_hash>
+        <record_name>x_2335421_vettal.finding_user.x_2335421_vettal.requester</record_name>
+        <reverted_from/>
+        <source>9b6db539c30913501e789d777d0131d2</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 19:24:51</sys_created_on>
+        <sys_id>d14c2796c30d17501e789d777d01318d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a26690bd170000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 19:24:51</sys_updated_on>
+        <type>Contained Role</type>
+        <update_guid>914c2796320d1750574ede04925c918c</update_guid>
+        <update_guid_history>914c2796320d1750574ede04925c918c:2024474355</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 00:01:56</sys_created_on>
+        <sys_db_object display_value="" name="sys_user_role_contains">sys_user_role_contains</sys_db_object>
+        <sys_id>08a022b551e1495c8c6a9be4086e8a90</sys_id>
+        <sys_metadata>d14c2796c30d17501e789d777d013186</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2335421_vettal.finding_user.x_2335421_vettal.requester</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_scope_delete display_value="">6e85e5db86b74455b9b4fbfb12831011</sys_scope_delete>
+        <sys_update_name>sys_user_role_contains_d14c2796c30d17501e789d777d013186</sys_update_name>
+        <sys_update_version display_value="sys_user_role_contains_d14c2796c30d17501e789d777d013186">d14c2796c30d17501e789d777d01318d</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 00:01:56</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -24,13 +24,16 @@ RiskScorer.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
         }
         score = Math.max(score, 0);
         var high = parseInt(gs.getProperty('x_2335421_vettal.high_threshold', '50'), 10);
-var tier = score >= high ? 'high' : (score >= 20 ? 'limited' : 'minimal');
+        var tier = score >= high ? 'high' : (score >= 20 ? 'limited' : 'minimal');
+        // NEW: hiring, credit, housing or similar decisions always go to the board
+        if (answers.high_impact_use) tier = 'high';
         return { score: score, tier: tier };
     },
 
     // Reads a Risk Assessment record into a plain object
     answersFrom: function (gr) {
         var answers = { prohibited_practice: gr.getValue('prohibited_practice') == '1' };
+        answers.high_impact_use = gr.getValue('high_impact_use') == '1'; // NEW
         for (var i = 0; i < this.FIELDS.length; i++) {
             answers[this.FIELDS[i]] = gr.getValue(this.FIELDS[i]) == '1';
         }
@@ -40,6 +43,7 @@ var tier = score >= high ? 'high' : (score >= 20 ? 'limited' : 'minimal');
     // Called from the browser with GlideAjax; values arrive as 'true' or 'false'
     getTier: function () {
         var answers = { prohibited_practice: this.getParameter('sysparm_prohibited_practice') == 'true' };
+        answers.high_impact_use = this.getParameter('sysparm_high_impact_use') == 'true'; // NEW
         for (var i = 0; i < this.FIELDS.length; i++) {
             answers[this.FIELDS[i]] = this.getParameter('sysparm_' + this.FIELDS[i]) == 'true';
         }
@@ -52,13 +56,13 @@ var tier = score >= high ? 'high' : (score >= 20 ? 'limited' : 'minimal');
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 20:56:46</sys_created_on>
         <sys_id>1eb088eac38d17501e789d777d01316d</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>RiskScorer</sys_name>
         <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
         <sys_update_name>sys_script_include_1eb088eac38d17501e789d777d01316d</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-12 02:07:53</sys_updated_on>
+        <sys_updated_on>2026-12-27 00:18:57</sys_updated_on>
     </sys_script_include>
 </record_update>
