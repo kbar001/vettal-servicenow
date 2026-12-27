@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_auth_profile_basic">
+    <sys_auth_profile_basic action="DELETE">
+        <name>vettal.api</name>
+        <password>﷞﷟﷒0f90b39ec30d17501e789d777d0131cd﷬﷔1﷬﷭IIJfts2zLdg8mJ3myzTDBg==ClQbB8ZYY01kQLtRgWsD3Ah0VnDiYuzzjI6HEn909SiRy7L4rOWVGQ6R0M04Qj7RuZDfhvQIOEkS_9vH6Uswmh6xMVON7o_4N8NOjbaYallWdmEMW9h9wh_7iW19XQ==﷮﷯</password>
+        <sys_class_name>sys_auth_profile_basic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 19:43:49</sys_created_on>
+        <sys_id>a670ff5ec30d17501e789d777d013151</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>vettal.api</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_auth_profile_basic_a670ff5ec30d17501e789d777d013151</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 19:51:42</sys_updated_on>
+        <username>vettal.api</username>
+    </sys_auth_profile_basic>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Vettal">d76db539c30913501e789d777d0131cd</application>
+        <file_path/>
+        <instance_id>0cb504e73b7c5f5416e44a8aa4e45ae9</instance_id>
+        <instance_name>dev503115</instance_name>
+        <name>sys_auth_profile_basic_a670ff5ec30d17501e789d777d013151</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_auth_profile_basic"><sys_auth_profile_basic action="INSERT_OR_UPDATE"><name>vettal.api</name><password>﷞﷟﷒0f90b39ec30d17501e789d777d0131cd﷬﷔1﷬﷭IIJfts2zLdg8mJ3myzTDBg==ClQbB8ZYY01kQLtRgWsD3Ah0VnDiYuzzjI6HEn909SiRy7L4rOWVGQ6R0M04Qj7RuZDfhvQIOEkS_9vH6Uswmh6xMVON7o_4N8NOjbaYallWdmEMW9h9wh_7iW19XQ==﷮﷯</password><sys_class_name>sys_auth_profile_basic</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 19:43:49</sys_created_on><sys_id>a670ff5ec30d17501e789d777d013151</sys_id><sys_mod_count>3</sys_mod_count><sys_name>vettal.api</sys_name><sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package><sys_policy/><sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope><sys_update_name>sys_auth_profile_basic_a670ff5ec30d17501e789d777d013151</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 19:51:42</sys_updated_on><username>vettal.api</username></sys_auth_profile_basic></record_update>]]></payload>
+        <payload_hash>1680682443</payload_hash>
+        <record_name>vettal.api</record_name>
+        <reverted_from/>
+        <source>9b6db539c30913501e789d777d0131d2</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 19:51:42</sys_created_on>
+        <sys_id>7e62f752c34d17501e789d777d013131</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a266a9534f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 19:51:42</sys_updated_on>
+        <type>Basic Auth Configuration</type>
+        <update_guid>7e62f752cb4d1750bf8427a8e6973930</update_guid>
+        <update_guid_history>7e62f752cb4d1750bf8427a8e6973930:1680682443,c431f3defa0d17509cac2dc942cece54:-49724383,9a01b79eff0d1750c48fe149bd4bc4f0:-1116169793,9f90b39e6b0d175011e9c0b861d6ebdb:120254343</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 00:11:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_auth_profile_basic">sys_auth_profile_basic</sys_db_object>
+        <sys_id>dddd7f333e444b9bb338078837586c79</sys_id>
+        <sys_metadata>a670ff5ec30d17501e789d777d013151</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>vettal.api</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_scope_delete display_value="">6e85e5db86b74455b9b4fbfb12831011</sys_scope_delete>
+        <sys_update_name>sys_auth_profile_basic_a670ff5ec30d17501e789d777d013151</sys_update_name>
+        <sys_update_version display_value="sys_auth_profile_basic_a670ff5ec30d17501e789d777d013151">7e62f752c34d17501e789d777d013131</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 00:11:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

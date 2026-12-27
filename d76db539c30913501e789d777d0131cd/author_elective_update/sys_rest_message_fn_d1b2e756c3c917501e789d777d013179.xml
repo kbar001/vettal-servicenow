@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn">
+    <sys_rest_message_fn action="DELETE">
+        <authentication_type>inherit_from_parent</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <content/>
+        <function_name>Default GET</function_name>
+        <http_method>get</http_method>
+        <lock>false</lock>
+        <oauth2_profile/>
+        <protocol_name/>
+        <qualified_name>Agify [ Default GET ]</qualified_name>
+        <rest_endpoint>https://api.agify.io</rest_endpoint>
+        <rest_message display_value="Agify">776127d2c3c917501e789d777d0131bd</rest_message>
+        <sys_class_name>sys_rest_message_fn</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 18:43:04</sys_created_on>
+        <sys_id>d1b2e756c3c917501e789d777d013179</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Default GET</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_rest_message_fn_d1b2e756c3c917501e789d777d013179</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:43:04</sys_updated_on>
+        <use_auth_mid_server/>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mid_server/>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message_fn>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Vettal">d76db539c30913501e789d777d0131cd</application>
+        <file_path/>
+        <instance_id>0cb504e73b7c5f5416e44a8aa4e45ae9</instance_id>
+        <instance_name>dev503115</instance_name>
+        <name>sys_rest_message_fn_d1b2e756c3c917501e789d777d013179</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn"><sys_rest_message_fn action="INSERT_OR_UPDATE"><authentication_type>inherit_from_parent</authentication_type><basic_auth_password/><basic_auth_profile/><basic_auth_user/><content/><function_name>Default GET</function_name><http_method>get</http_method><lock>false</lock><oauth2_profile/><protocol_name/><qualified_name>Agify [ Default GET ]</qualified_name><rest_endpoint>https://api.agify.io</rest_endpoint><rest_message display_value="Agify">776127d2c3c917501e789d777d0131bd</rest_message><sys_class_name>sys_rest_message_fn</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 18:43:04</sys_created_on><sys_id>d1b2e756c3c917501e789d777d013179</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Default GET</sys_name><sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package><sys_policy/><sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope><sys_update_name>sys_rest_message_fn_d1b2e756c3c917501e789d777d013179</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 18:43:04</sys_updated_on><use_auth_mid_server/><use_basic_auth>false</use_basic_auth><use_mid_server/><use_mutual_auth>false</use_mutual_auth></sys_rest_message_fn></record_update>]]></payload>
+        <payload_hash>-1285241089</payload_hash>
+        <record_name>Default GET</record_name>
+        <reverted_from/>
+        <source>9b6db539c30913501e789d777d0131d2</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 18:43:04</sys_created_on>
+        <sys_id>5db2e756c3c917501e789d777d01317e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2666a7bcb0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:43:04</sys_updated_on>
+        <type>HTTP Method</type>
+        <update_guid>1db2e75678c91750529ffe2cbfba497d</update_guid>
+        <update_guid_history>1db2e75678c91750529ffe2cbfba497d:-1285241089</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 00:24:54</sys_created_on>
+        <sys_db_object display_value="" name="sys_rest_message_fn">sys_rest_message_fn</sys_db_object>
+        <sys_id>01c020488a9d4559b2c152f3edfc02a1</sys_id>
+        <sys_metadata>d1b2e756c3c917501e789d777d013179</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Default GET</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_scope_delete display_value="">6e85e5db86b74455b9b4fbfb12831011</sys_scope_delete>
+        <sys_update_name>sys_rest_message_fn_d1b2e756c3c917501e789d777d013179</sys_update_name>
+        <sys_update_version display_value="sys_rest_message_fn_d1b2e756c3c917501e789d777d013179">5db2e756c3c917501e789d777d01317e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 00:24:54</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

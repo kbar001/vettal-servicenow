@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Lab 1.3.1 Using the Syntax Editor</name>
+        <order/>
+        <script><![CDATA[// Code to test the Syntax Editor features
+// Syntax coloring
+// Special character highlighteing
+// Layout
+// And more!
+
+var myString = "Hello World";
+var myNum = 32;
+var myArray = ["Smartphone", "Tablet", "Laptop"];
+
+var myObj = {
+	property1: "first",
+	propertyTwo: "second",
+	property3: "third"
+};
+
+for (var i=0; i< myArray.length; i++) {
+	alert("The current value of myArray is: " + myArray[i]);
+}
+
+]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 18:03:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d04245c8c31ddf501e789d777d013123</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Lab 1.3.1 Using the Syntax Editor</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_update_name>sys_script_client_d04245c8c31ddf501e789d777d013123</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 18:13:46</sys_updated_on>
+        <table>incident</table>
+        <type/>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Vettal">d76db539c30913501e789d777d0131cd</application>
+        <file_path/>
+        <instance_id>0cb504e73b7c5f5416e44a8aa4e45ae9</instance_id>
+        <instance_name>dev503115</instance_name>
+        <name>sys_script_client_d04245c8c31ddf501e789d777d013123</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;false&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field/&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Lab 1.3.1 Using the Syntax Editor&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[// Code to test the Syntax Editor features
+// Syntax coloring
+// Special character highlighteing
+// Layout
+// And more!
+
+var myString = "Hello World";
+var myNum = 32;
+var myArray = ["Smartphone", "Tablet", "Laptop"];
+
+var myObj = {
+	property1: "first",
+	propertyTwo: "second",
+	property3: "third"
+};
+
+for (var i=0; i&lt; myArray.length; i++) {
+	alert("The current value of myArray is: " + myArray[i]);
+}
+
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 18:03:16&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;d04245c8c31ddf501e789d777d013123&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;Lab 1.3.1 Using the Syntax Editor&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Vettal" source="x_2335421_vettal"&gt;d76db539c30913501e789d777d0131cd&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Vettal"&gt;d76db539c30913501e789d777d0131cd&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_d04245c8c31ddf501e789d777d013123&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 18:13:46&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;type/&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1380980668</payload_hash>
+        <record_name>Lab 1.3.1 Using the Syntax Editor</record_name>
+        <reverted_from/>
+        <source>fb358d2ec34557501e789d777d013185</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 18:13:46</sys_created_on>
+        <sys_id>fcfb810cc35ddf501e789d777d013180</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2800f751c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 18:13:46</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>7cfb810cd45ddf50136acfc03755f87f</update_guid>
+        <update_guid_history>7cfb810cd45ddf50136acfc03755f87f:1380980668,303a85c8e71ddf509c42b9d6c1ada3f7:949222716,cf8989c4f85ddf507250bef630d69ef2:1678571554</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 00:23:11</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>010f35d89a8b4b60800171ece5768900</sys_id>
+        <sys_metadata>d04245c8c31ddf501e789d777d013123</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Lab 1.3.1 Using the Syntax Editor</sys_name>
+        <sys_package display_value="Vettal" source="x_2335421_vettal">d76db539c30913501e789d777d0131cd</sys_package>
+        <sys_parent display_value="Incident">1880cc1b1964131045651682326bda22</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Vettal">d76db539c30913501e789d777d0131cd</sys_scope>
+        <sys_scope_delete display_value="">6e85e5db86b74455b9b4fbfb12831011</sys_scope_delete>
+        <sys_update_name>sys_script_client_d04245c8c31ddf501e789d777d013123</sys_update_name>
+        <sys_update_version display_value="sys_script_client_d04245c8c31ddf501e789d777d013123">fcfb810cc35ddf501e789d777d013180</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 00:23:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
